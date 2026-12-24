@@ -15,7 +15,7 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
 ]
 dependencies = [
-    "mcp>=2",
+    "mcp>=2.4.0",
     "MetaTrader5>=5.0.45; sys_platform == 'win32'",
 ]
 
